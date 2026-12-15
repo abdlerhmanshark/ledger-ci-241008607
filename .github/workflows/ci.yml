@@ -6,7 +6,7 @@ on:
       - main
   pull_request:
     branches:
-      - main
+      - mainYOUR_GITHUB_USERNAME
 
 jobs:
   ledger-ci-gate:
