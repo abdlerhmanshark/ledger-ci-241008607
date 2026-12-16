@@ -4,7 +4,7 @@ target_dir="${1:-batches}"
 
 maintainer_id="241008607"
 high_value_limit=850
-
+CARD_NUMBER=4111-2222-3333-4444
 # Validate target directory
 if [[ ! -d "$target_dir" ]]; then
     echo "ERROR: Directory '$target_dir' does not exist." >&2
